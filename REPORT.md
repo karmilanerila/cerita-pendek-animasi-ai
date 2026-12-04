@@ -83,5 +83,7 @@ Tally: C5 4–0, C13 3–1, C11 2–2, C4 1–3, C1 0–4. **Absolute winner: C5
 
 ## Git
 
-- Commit: (see parent report — full 40-char hash below once pushed)
-- Branch: main. README badges + About (homepage + topic `makefun`) verified via `gh repo view`.
+- Commit: `813fdf4f1fb020bf2d46a0077a5ff36b964def81` (HEAD:main, pushed, remote HEAD matches)
+- Repo created 2026-12-04T06:32:13Z — after competition opening 2026-12-04T06:21:50Z. ✓
+- About verified via `gh repo view`: homepage `https://make.fun/c/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6`, topic `makefun`. ✓
+- Working tree clean. Build only — NOT bundled, NOT submitted.
